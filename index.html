@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Littles Tuition Center | RK Hegde Nagar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{ scroll-behavior:smooth; }
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#f8fafc;
+  color:#1e293b;
+}
+
+/* NAVBAR */
+nav{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(255,255,255,0.85);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid #e2e8f0;
+}
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 24px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.logo-box{
+  background:#2563eb;
+  color:#fff;
+  padding:6px 10px;
+  border-radius:10px;
+  font-weight:800;
+  font-size:20px;
+}
+.logo span{
+  font-size:20px;
+  font-weight:800;
+  color:#1e3a8a;
+}
+nav a{
+  text-decoration:none;
+  color:#475569;
+  font-weight:500;
+  margin-left:24px;
+}
+nav a:hover{ color:#2563eb; }
+
+/* HERO */
+.hero{
+  position:relative;
+  background:#1e3a8a;
+  color:#fff;
+  padding:120px 20px;
+  text-align:center;
+}
+.hero img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0.2;
+}
+.hero-content{
+  position:relative;
+  max-width:900px;
+  margin:auto;
+}
+.badge{
+  display:inline-block;
+  padding:6px 16px;
+  border-radius:999px;
+  background:rgba(59,130,246,0.3);
+  border:1px solid rgba(147,197,253,0.4);
+  font-size:13px;
+  font-weight:600;
+  margin-bottom:24px;
+}
+.hero h1{
+  font-size:48px;
+  font-weight:800;
+  margin-bottom:24px;
+}
+.hero p{
+  font-size:18px;
+  color:#dbeafe;
+  margin-bottom:40px;
+}
+.hero-buttons a{
+  display:inline-block;
+  padding:16px 32px;
+  border-radius:14px;
+  font-weight:700;
+  text-decoration:none;
+  margin:6px;
+}
+.btn-primary{
+  background:#fff;
+  color:#1e3a8a;
+}
+.btn-secondary{
+  background:rgba(30,64,175,0.5);
+  border:1px solid rgba(147,197,253,0.4);
+  color:#fff;
+}
+
+/* FEATURES */
+.features{
+  padding:80px 20px;
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+  text-align:center;
+}
+.feature-box span{
+  font-size:32px;
+  display:inline-block;
+  padding:20px;
+  border-radius:18px;
+  margin-bottom:20px;
+}
+.feature-blue{background:#dbeafe;color:#2563eb;}
+.feature-green{background:#dcfce7;color:#16a34a;}
+.feature-orange{background:#ffedd5;color:#ea580c;}
+
+/* CLASSES */
+.classes{
+  background:#f1f5f9;
+  padding:80px 20px;
+}
+.classes h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:60px;
+}
+.class-grid{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:30px;
+}
+.card{
+  background:#fff;
+  padding:32px;
+  border-radius:18px;
+  border-bottom:5px solid #2563eb;
+  transition:.3s;
+}
+.card:hover{ box-shadow:0 20px 40px rgba(0,0,0,.1); }
+
+/* PROGRAMS */
+.programs{
+  padding:80px 20px;
+}
+.program-box{
+  background:#2563eb;
+  color:#fff;
+  border-radius:30px;
+  padding:60px 30px;
+  max-width:1000px;
+  margin:auto;
+  text-align:center;
+}
+.program-grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:24px;
+}
+.program-card{
+  background:rgba(30,64,175,0.5);
+  border:1px solid rgba(147,197,253,0.3);
+  padding:24px;
+  border-radius:18px;
+}
+
+/* CONTACT */
+.contact{
+  padding:80px 20px;
+}
+.contact-box{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  background:#fff;
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:0 30px 60px rgba(0,0,0,.15);
+}
+.contact-left{
+  background:#0f172a;
+  color:#fff;
+  padding:60px;
+  flex:1;
+}
+.contact-right{
+  padding:60px;
+  flex:1;
+}
+.contact input,
+.contact textarea{
+  width:100%;
+  padding:16px;
+  margin-bottom:16px;
+  border:none;
+  border-radius:14px;
+  background:#f1f5f9;
+}
+.contact button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:14px;
+  background:#2563eb;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  border-top:1px solid #e2e8f0;
+  padding:40px 20px;
+  text-align:center;
+  color:#64748b;
+}
+
+@media(max-width:768px){
+  .hero h1{font-size:36px;}
+  .contact-left,.contact-right{padding:40px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-container">
+    <div class="logo">
+      <div class="logo-box">SL</div>
+      <span>Smart Littles</span>
+    </div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#classes">Classes</a>
+      <a href="#programs">Programs</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52">
+  <div class="hero-content">
+    <div class="badge">Personalized Learning for LKG - 8th Std</div>
+    <h1>Building a Strong Foundation for Future Leaders</h1>
+    <p>Expert tutoring in RK Hegde Nagar with a focus on conceptual clarity and academic excellence.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Enroll Your Child</a>
+      <a href="#programs" class="btn-secondary">View Summer Programs</a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature-box">
+    <span class="feature-blue">🎯</span>
+    <h3>Small Batch Sizes</h3>
+    <p>Individual attention for every child.</p>
+  </div>
+  <div class="feature-box">
+    <span class="feature-green">✍️</span>
+    <h3>Exam Readiness</h3>
+    <p>Extra revision during exams.</p>
+  </div>
+  <div class="feature-box">
+    <span class="feature-orange">🌟</span>
+    <h3>Holistic Growth</h3>
+    <p>Coding, typing & communication skills.</p>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section id="classes" class="classes">
+  <h2>Academic Excellence</h2>
+  <div class="class-grid">
+    <div class="card">🎒 <h3>LKG to 8th Std</h3></div>
+    <div class="card">📚 <h3>All Subjects</h3></div>
+    <div class="card">⏰ <h3>5 PM – 8 PM</h3></div>
+    <div class="card">💳 <h3>Flexible Fees</h3></div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="programs">
+  <div class="program-box">
+    <h2>Summer Vacation Special</h2>
+    <div class="program-grid">
+      <div class="program-card">💻 Typing</div>
+      <div class="program-card">🧩 Coding</div>
+      <div class="program-card">🗣 English</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-box">
+    <div class="contact-left">
+      <h2>Get In Touch</h2><br>
+      📍 RK Hegde Nagar, Bangalore<br><br>
+      📞 +91 7019855456
+    </div>
+    <div class="contact-right">
+      <h3>Send a Message</h3><br>
+      <input placeholder="Parent's Name">
+      <input placeholder="Phone Number">
+      <textarea placeholder="Message"></textarea>
+      <button>Request Admission Details</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Smart Littles Tuition Center. All Rights Reserved.
+</footer>
+
+</body>
+</html>
